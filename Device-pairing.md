@@ -85,7 +85,7 @@ An example of response would be the following:
 }
 ```
 
-_To protect my privacy, I've replaced sensible values with "X" placeholder. _
+_To protect my privacy, I've replaced sensible values with "X" placeholder._
 
 As you can see, the device returns some information about itself. Particularly relevant are the hardware and firmware information, that can be used by the app itself to check if the device is supported or not. 
 
