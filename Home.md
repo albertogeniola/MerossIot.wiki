@@ -8,3 +8,5 @@ I do not recommend using this library for production project, since I am not sur
 
 ## Architecture
 While we have no official details about the Meross cloud system architecture, it is no secret that they are running a MQTT server on the Amazon AWS cloud. At least, their system is based on a distributed architecture, in which take part both a MQTT broker and a web-server endpoint, which is in charge of registering/authenticating Meross users.
+
+![](https://github.com/albertogeniola/MerossIot/blob/master/Untitled%20Diagram.png?raw=true)
