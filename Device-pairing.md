@@ -11,7 +11,7 @@ It appears that the MS310 runs a DHCP server on the network 10.10.10.0/24 bindin
 
 ## Configuration phase
 The next step that the App Performs is to gather details about the Meross device. 
-Such data exchange is performed via HTTP POST messages. All the local communication between the Meross Application and the Meross switch appears to rely to the same data-packets that are exchanged over the MQTT protocol, that is described in section ####. However, it seems that the device does not perform any signature validation check, nor it cares about the messageId/from header parameters of the request. All it takes into account are the namespace, the method and the payload attributes of the request. The rest of the parameters **must be present** into the message, but can be blank. 
+Such data exchange is performed via HTTP POST messages. All the local communication between the Meross Application and the Meross switch appears to rely to the same data-packets that are exchanged over the MQTT protocol, that is described in section [MQTT Topics and Messages](https://github.com/albertogeniola/MerossIot/wiki/MQTT-Topics-and-Messages). However, it seems that the device does not perform any signature validation check, nor it cares about the messageId/from header parameters of the request. All it takes into account are the namespace, the method and the payload attributes of the request. The rest of the parameters **must be present** into the message, but can be blank. 
 
 ### Getting device info
 The first post message that is issued by the app to the device is the following:
