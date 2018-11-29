@@ -2,7 +2,7 @@
 The Meross app talks directly with a HTTP API endpoint when the user firstly register. So far, it seems that the API offer the following methods:
 - Login
 - Device listing
-- App usage tracing
+- App usage tracing (TBD)
 - Register (TBD)
 
 ## Login
